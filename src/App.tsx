@@ -4,9 +4,9 @@ import { AppBarMenu } from './components/layout/AppBarMenu'
 import { useState } from 'react'
 import { SideNav } from './components/layout/SideNav';
 import { BrowserRouter as Router, Route, Routes, Navigate } from 'react-router-dom';
-import { LoginForm } from './components/auth/loginForm';
+import { LoginForm } from './components/auth/LoginForm';
 import Swal from 'sweetalert2';
-import CareerList from './components/careers/CareerLIst';
+import CareerList from './components/careers/CareerList';
 
 function App() {
 
